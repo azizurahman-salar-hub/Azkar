@@ -1,0 +1,2 @@
+# Azkar
+Islamic Azkar application.
